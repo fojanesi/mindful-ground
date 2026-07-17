@@ -8,7 +8,7 @@ to find every spot that needs her real details.
 
 | File | What it is |
 |---|---|
-| `index.html` | The full one-page website (hero, stats, about, approach, quote banner, services, testimonials, FAQ, contact) |
+| `index.html` | The full one-page website (hero, stats, about, approach, students & teens, quote banner, fitness partnership, services, testimonials, FAQ, contact) |
 | `styles.css` | All styling — colors, fonts, layout, animations |
 | `script.js` | Mobile menu, testimonial slider, animated counters, parallax, scroll progress, back-to-top |
 | `images/` | AI-generated placeholder photos (hero, about, banner) — swap for real photos anytime |
@@ -34,10 +34,16 @@ The site uses Laura's real name (**Laura Fojanesi**) with the working brand name
 - **`index.html`** — page title/description, brand name (nav + footer), tagline,
   bio, credentials, package names/prices, testimonials, FAQ ideal-client line,
   email address, social links
-- **Photos** — `images/hero.png` and `images/about.png` are AI-generated
-  placeholders (not Laura). Replace them with real photos of her — keep the same
-  filenames and nothing else needs to change. `images/banner.png` (landscape) can
-  stay or be swapped for any wide calm-nature photo.
+- **Photos** — all images in `images/` are AI-generated placeholders (none are
+  Laura or Antonio). Replace `hero.png` / `about.png` with real photos of Laura,
+  `fitness.png` with a real photo of Antonio or Precision Athlete, and
+  `students.png` with any real student/teen photo — keep the same filenames and
+  nothing else needs to change. `banner.png` (landscape) can stay.
+- **Students & Teens section** — includes a disclaimer that evaluations happen
+  through schools and coaching is not therapy/assessment; have Laura confirm the
+  wording fits what she can offer privately in her state
+- **Fitness section** — describes Antonio Cordova and Precision Athlete (UWS,
+  NYC, 15+ years); confirm details and the Total Body Health pricing with him
 - **Stats band** — the four numbers under the hero (years studying, coaching
   hours, clients) are placeholders; update them in `index.html`
 - **Contact form** — currently uses `mailto:` (opens the visitor's email app).

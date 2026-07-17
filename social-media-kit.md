@@ -61,8 +61,12 @@ with: Book a call / Website / Newsletter). See section 8.
 3. **Myth-Busting** — gentle corrections of pop-psych misinformation ("you don't need motivation to start", "self-care isn't always a bath")
 4. **Client Journeys & Proof** — anonymized wins, before/after mindset shifts, testimonials (always with permission)
 5. **Meet Your Coach** — her story, why psychology + the body, behind-the-scenes, values, coaching vs. therapy explainers
+6. **Teens & Parents** — what she sees as a school psychologist (anonymized), study-habit science, how parents can support without pushing, teen confidence and motivation
+7. **Total Body Health (collab)** — joint content with brother Antonio Cordova of Precision Athlete (@precisionathlete **[EDIT ME — confirm his handle]**): how strength training changes mood, nutrition and focus, mind-muscle posts, joint reels
 
-Suggested mix: 2 science / 2 practice / 1 myth / 1 proof / 1 personal per week-ish rotation.
+Suggested mix: 2 science / 2 practice / 1 myth / 1 proof / 1 personal per week-ish rotation,
+with a teens/parents post and an Antonio collab post each slotting in every week or two.
+Collab posts (Instagram "Invite Collaborator") show up on both accounts and grow both audiences.
 
 ## 5. 15 Ready-to-Edit Post Ideas
 

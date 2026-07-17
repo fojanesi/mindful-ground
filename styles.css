@@ -444,6 +444,72 @@ img { max-width: 100%; display: block; }
   background: var(--terracotta);
 }
 
+/* ---------- students & fitness sections ---------- */
+
+.students { background: var(--cream); }
+
+.fitness { background: var(--sage-tint); }
+
+.side-photo { position: relative; }
+
+.side-photo img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.side-photo.wide img { aspect-ratio: 4 / 3; }
+
+.side-photo:hover img {
+  transform: scale(1.015);
+  box-shadow: 0 18px 55px rgba(46, 53, 47, 0.16);
+}
+
+.photo-badge.badge-alt { background: var(--terracotta); }
+
+.students-copy p,
+.fitness-copy p { margin-bottom: 1.1rem; }
+
+.feature-list {
+  list-style: none;
+  margin: 1.4rem 0 1.8rem;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.feature-list li {
+  position: relative;
+  padding-left: 1.9rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.45em;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--terracotta);
+}
+
+.feature-list strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 0.15rem;
+}
+
+.fine-print {
+  font-size: 0.82rem;
+  color: var(--sage);
+  margin-bottom: 1.6rem;
+}
+
 /* ---------- approach cards ---------- */
 
 .cards {
@@ -933,7 +999,11 @@ img { max-width: 100%; display: block; }
 @media (max-width: 860px) {
   .grid-2 { grid-template-columns: 1fr; }
 
-  .about-photo { max-width: 380px; margin: 0 auto; }
+  .about-photo, .side-photo { max-width: 380px; margin: 0 auto; }
+
+  .side-photo.wide { max-width: 460px; }
+
+  .fitness .side-photo { order: 2; }
 
   .nav-toggle { display: flex; }
 
@@ -952,7 +1022,7 @@ img { max-width: 100%; display: block; }
     transition: max-height 0.3s ease;
   }
 
-  .nav-links.open { max-height: 340px; }
+  .nav-links.open { max-height: 480px; }
 
   .nav-links a {
     padding: 1rem 1.5rem;

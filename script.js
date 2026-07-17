@@ -148,7 +148,7 @@ window.addEventListener("scroll", () => {
 onScroll();
 
 /* ---------- active nav link highlighting ---------- */
-const sections = ["about", "approach", "services", "faq"].map((id) => document.getElementById(id));
+const sections = ["about", "approach", "students", "fitness", "services", "faq"].map((id) => document.getElementById(id));
 const navAnchors = document.querySelectorAll("a[data-nav]");
 
 const sectionObserver = new IntersectionObserver(
