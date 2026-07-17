@@ -1,14 +1,16 @@
-# Mindful Ground — Coaching Website & Social Kit
+# Mindful Ground — Team Website & Social Kit
 
-A one-page website plus an Instagram launch kit for a mind-body life coaching
-practice. Everything is placeholder copy — search the files for **`[EDIT ME]`**
-to find every spot that needs her real details.
+A one-page website plus an Instagram launch kit for a sibling-team mind-body
+health practice: Laura Fojanesi (psychology-based coaching, school psychologist)
+and Antonio Cordova (Precision Athlete — fitness & nutrition), serving both
+adolescents and adults. Search the files for **`[EDIT ME]`** to find every spot
+that needs real details.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `index.html` | The full one-page website (hero, stats, about, approach, students & teens, quote banner, fitness partnership, services, testimonials, FAQ, contact) |
+| `index.html` | The full one-page website (hero, stats, meet the team, approach, adolescents, quote banner, adults, programs, testimonials, FAQ, contact) |
 | `styles.css` | All styling — colors, fonts, layout, animations |
 | `script.js` | Mobile menu, testimonial slider, animated counters, parallax, scroll progress, back-to-top |
 | `images/` | AI-generated placeholder photos (hero, about, banner) — swap for real photos anytime |
@@ -28,8 +30,11 @@ Then open http://localhost:8080
 
 ## What to edit (search for `[EDIT ME]`)
 
-The site uses Laura's real name (**Laura Fojanesi**) with the working brand name
-**"Mindful Ground"** — find-and-replace the brand once she picks a real one.
+The site uses Laura's and Antonio's real names with the working brand name
+**"Mindful Ground"** — find-and-replace the brand once they pick a real one.
+All four program prices (Adult Total Health \$795, Teen Total Health \$595,
+Coaching Only \$450, Training & Nutrition Only \$400) are invented placeholders
+for Laura and Antonio to set together.
 
 - **`index.html`** — page title/description, brand name (nav + footer), tagline,
   bio, credentials, package names/prices, testimonials, FAQ ideal-client line,

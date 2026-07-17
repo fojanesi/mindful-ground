@@ -444,11 +444,90 @@ img { max-width: 100%; display: block; }
   background: var(--terracotta);
 }
 
-/* ---------- students & fitness sections ---------- */
+/* ---------- meet the team ---------- */
+
+.team { background: var(--white); }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
+.team-card {
+  background: var(--cream);
+  border: 1px solid rgba(46, 53, 47, 0.08);
+  border-radius: var(--radius);
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.team-photo {
+  position: relative;
+  margin-bottom: 1.6rem;
+}
+
+.team-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3.4;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.team-role {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 0.4rem;
+}
+
+.team-card h3 {
+  font-size: 1.55rem;
+  margin-bottom: 0.7rem;
+}
+
+.team-card > p { font-size: 0.95rem; margin-bottom: 1.2rem; }
+
+.team-list {
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.team-list li {
+  position: relative;
+  padding-left: 1.6rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.team-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sage);
+}
+
+/* ---------- cohort sections (adolescents & adults) ---------- */
 
 .students { background: var(--cream); }
 
-.fitness { background: var(--sage-tint); }
+.adults { background: var(--white); }
+
+.adults-copy p { margin-bottom: 1.1rem; }
 
 .side-photo { position: relative; }
 
@@ -878,6 +957,7 @@ img { max-width: 100%; display: block; }
 }
 
 .contact-form input,
+.contact-form select,
 .contact-form textarea {
   font-family: var(--font-body);
   font-size: 0.96rem;
@@ -891,6 +971,7 @@ img { max-width: 100%; display: block; }
 }
 
 .contact-form input:focus,
+.contact-form select:focus,
 .contact-form textarea:focus {
   outline: none;
   border-color: var(--sage);
@@ -1003,7 +1084,7 @@ img { max-width: 100%; display: block; }
 
   .side-photo.wide { max-width: 460px; }
 
-  .fitness .side-photo { order: 2; }
+  .adults .side-photo { order: 2; }
 
   .nav-toggle { display: flex; }
 

@@ -1,7 +1,9 @@
-# Social Media Kit — Mindful Ground Coaching
+# Social Media Kit — Mindful Ground
 
-Instagram-first launch kit for a mind-body life coaching practice. Everything marked
-**[EDIT ME]** is a placeholder — swap in her real name, handle, and details before posting.
+Instagram-first launch kit for a sibling-team mind-body health practice: Laura
+Fojanesi (psychology-based coaching) + Antonio Cordova (Precision Athlete fitness &
+nutrition), serving adolescents and adults. Everything marked **[EDIT ME]** is a
+placeholder — confirm names, handles, and details before posting.
 
 ---
 
@@ -14,27 +16,32 @@ Instagram-first launch kit for a mind-body life coaching practice. Everything ma
 - `@laurafojanesi.coaching` (name-based — best for personal branding)
 - `@themindbodycoach.laura`
 
-**Display name** (searchable — include keywords): `Laura Fojanesi | Mind-Body Life Coach`
+**Display name** (searchable — include keywords): `Laura & Antonio | Mind + Body Health`
+
+> Strategy note: run one shared brand account (@mindfulground) fronted by both
+> siblings, and cross-post to Antonio's existing Precision Athlete audience using
+> Instagram collab posts. Laura can also keep a personal professional account that
+> reshares the brand content.
 
 > Tip: the display name field is searchable on Instagram, so "Life Coach" and
 > "Mind-Body" in the display name matter more than a clever handle.
 
 ## 2. Bio Options (150-character Instagram limit)
 
-**Option A — credential-forward:**
-> Life coach with a Master's in Psychology 🧠
-> Helping you turn stress into calm & stuck into momentum
-> Mind + body, backed by science ↓ Free discovery call
+**Option A — team-forward:**
+> Psychologist 🧠 + strength coach 💪 (and siblings)
+> One plan for your mind & body — teens + adults
+> ↓ Free discovery call
 
 **Option B — outcome-forward:**
-> Your mind & body are on the same team — I'll help you prove it
-> M.S. Psychology | 1:1 coaching
-> ↓ Book a free 20-min call
+> Your mind & body are on the same team — we prove it
+> M.S. Psychology × Precision Athlete NYC
+> Coaching · Fitness · Nutrition ↓ Start here
 
 **Option C — warm & personal:**
-> Psychology you can feel 🌿
-> M.S. Psych → life coach for stress, burnout & big transitions
-> Online, worldwide ↓ Start here
+> Health that's whole 🌿 Brother-sister team
+> Psychology-based coaching + training & nutrition
+> Teens & adults, online + NYC ↓ Book a call
 
 **Link in bio:** point to the website's contact section (or a Linktree/Beacons page
 with: Book a call / Website / Newsletter). See section 8.
