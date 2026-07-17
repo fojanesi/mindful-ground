@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- [EDIT ME] Update the title/description if the brand name changes -->
+  <title>Mindful Ground — Mind-Body Life Coaching with Laura Fojanesi, M.S.</title>
+  <meta name="description" content="Life coaching grounded in psychology and the mind-body connection. Work with Laura Fojanesi, M.S. Psychology, to build calm, clarity, and lasting change." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- scroll progress bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <!-- [EDIT ME] Brand name -->
+      <a href="#top" class="nav-logo">Mindful <em>Ground</em></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-nav>About</a>
+        <a href="#approach" data-nav>Approach</a>
+        <a href="#services" data-nav>Services</a>
+        <a href="#faq" data-nav>FAQ</a>
+        <a href="#contact" class="nav-cta">Book a Call</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Life Coaching &middot; Mind-Body Wellness</p>
+          <!-- [EDIT ME] Tagline -->
+          <h1 class="reveal delay-1">Where psychology<br /><em>meets the body.</em></h1>
+          <p class="hero-sub reveal delay-2">
+            Your mind and body are in constant conversation. I help you listen —
+            using evidence-based psychology to turn stress, stuckness, and self-doubt
+            into calm, clarity, and momentum.
+          </p>
+          <div class="hero-actions reveal delay-3">
+            <a href="#contact" class="btn btn-primary">Book a Free Discovery Call</a>
+            <a href="#approach" class="btn btn-ghost">Explore the Approach</a>
+          </div>
+          <p class="hero-cred reveal delay-4">Laura Fojanesi &middot; M.S. Psychology &middot; Certified Life Coach</p>
+        </div>
+        <div class="hero-visual reveal delay-2" data-parallax="0.06">
+          <!-- [EDIT ME] AI-generated placeholder — replace with a real photo of Laura -->
+          <img src="images/hero.png" alt="A woman taking a calm, grounding breath" />
+          <div class="hero-chip chip-1">
+            <span class="chip-dot"></span> Nervous system, regulated
+          </div>
+          <div class="hero-chip chip-2">
+            <span class="chip-dot"></span> Backed by psychology
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS BAND ============ -->
+    <section class="stats">
+      <div class="section-inner stats-row">
+        <!-- [EDIT ME] Replace with Laura's real numbers -->
+        <div class="stat reveal">
+          <p class="stat-num"><span data-count="7">0</span>+</p>
+          <p class="stat-label">Years studying psychology</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num"><span data-count="200">0</span>+</p>
+          <p class="stat-label">Coaching hours delivered</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num"><span data-count="40">0</span>+</p>
+          <p class="stat-label">Clients guided to calmer lives</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num"><span data-count="100">0</span>%</p>
+          <p class="stat-label">Online — work from anywhere</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="section-inner grid-2">
+        <div class="about-photo reveal" data-parallax="0.04">
+          <!-- [EDIT ME] AI-generated placeholder — replace with a real photo of Laura:
+               <img src="images/laura.jpg" alt="Laura Fojanesi, life coach" /> -->
+          <img src="images/about.png" alt="Journaling in warm morning light" />
+          <div class="photo-badge">M.S.<small>Psychology</small></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow reveal">About</p>
+          <h2 class="reveal">Hi, I'm Laura.</h2>
+          <!-- [EDIT ME] Bio — replace with her real story -->
+          <p class="reveal">
+            I hold a Master's degree in Psychology, and I've spent years studying one
+            simple truth: <strong>lasting change doesn't happen in the mind alone.</strong>
+            The way you breathe, sleep, move, and carry tension shapes the way you
+            think, decide, and feel — and vice versa.
+          </p>
+          <p class="reveal">
+            As a life coach, I bring the science of psychology out of the textbook and
+            into your everyday life. Together we look at the whole picture — your
+            thought patterns <em>and</em> your nervous system, your goals <em>and</em>
+            your energy — to build change that actually sticks.
+          </p>
+          <p class="reveal">
+            My work is warm, practical, and grounded in research. No fluff, no
+            one-size-fits-all worksheets. Just a structured, compassionate partnership
+            focused on you.
+          </p>
+          <ul class="about-list reveal">
+            <li>Master of Science in Psychology <!-- [EDIT ME] university --></li>
+            <li>Specialty: stress, burnout &amp; the mind-body connection</li>
+            <li>Sessions online — work with me from anywhere</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH ============ -->
+    <section class="section approach" id="approach">
+      <div class="section-inner">
+        <p class="eyebrow center reveal">The Approach</p>
+        <h2 class="center reveal">Psychology you can <em>feel.</em></h2>
+        <p class="section-sub center reveal">
+          Every engagement blends four evidence-informed lenses — because your mind
+          doesn't operate separately from your body, and your coaching shouldn't either.
+        </p>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon">01</div>
+            <h3>Nervous System Awareness</h3>
+            <p>
+              Learn to read your body's stress signals — racing heart, shallow breath,
+              tight shoulders — and use simple, science-backed tools to shift from
+              survival mode into a state where clear thinking is possible.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">02</div>
+            <h3>Thoughts &amp; Beliefs</h3>
+            <p>
+              Drawing on cognitive psychology, we identify the thought patterns and
+              hidden beliefs that keep you looping — and replace them with perspectives
+              that serve the life you're building.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">03</div>
+            <h3>Body-Based Practices</h3>
+            <p>
+              Breathwork, movement, grounding, and rest aren't extras — they're
+              leverage. We build small somatic practices into your day so your body
+              becomes an ally, not an obstacle.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">04</div>
+            <h3>Habits &amp; Behavior Change</h3>
+            <p>
+              Insight without action fades. Using behavioral science, we design tiny,
+              sustainable habits — and the accountability structure to make them
+              stick for good.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUOTE BANNER (parallax) ============ -->
+    <section class="banner">
+      <div class="banner-bg" data-parallax-bg style="background-image: url('images/banner.png');"></div>
+      <div class="banner-overlay"></div>
+      <div class="banner-content reveal">
+        <p class="banner-quote">&ldquo;Between stimulus and response there is a space.<br />
+        In that space is our power to choose.&rdquo;</p>
+        <p class="banner-cite">— Viktor Frankl <!-- [EDIT ME] swap for her favorite quote --></p>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="section-inner">
+        <p class="eyebrow center reveal">Work With Me</p>
+        <h2 class="center reveal">Choose your <em>pace.</em></h2>
+        <p class="section-sub center reveal">
+          All sessions are held online. Not sure where to start? Book a free
+          20-minute discovery call and we'll figure it out together.
+        </p>
+        <div class="pricing">
+          <!-- [EDIT ME] All package names, prices, and inclusions are placeholders -->
+          <article class="price-card reveal">
+            <h3>Clarity Session</h3>
+            <p class="price"><span>$150</span> / single session</p>
+            <ul>
+              <li>90-minute deep-dive session</li>
+              <li>One focused challenge or decision</li>
+              <li>Personalized mind-body toolkit</li>
+              <li>Written action summary</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost">Book a Session</a>
+          </article>
+          <article class="price-card featured reveal">
+            <p class="tag">Most Popular</p>
+            <h3>Monthly 1:1 Coaching</h3>
+            <p class="price"><span>$450</span> / month</p>
+            <ul>
+              <li>Three 60-minute sessions per month</li>
+              <li>Ongoing support between sessions</li>
+              <li>Custom practices &amp; habit tracking</li>
+              <li>Minimum 3-month commitment</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Start Coaching</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>The Reset Intensive</h3>
+            <p class="price"><span>$1,200</span> / 6 weeks</p>
+            <ul>
+              <li>Six weekly 75-minute sessions</li>
+              <li>Full mind-body assessment</li>
+              <li>Daily practice plan &amp; check-ins</li>
+              <li>For burnout &amp; major transitions</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost">Apply Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS (slider) ============ -->
+    <section class="section testimonials">
+      <div class="section-inner narrow">
+        <p class="eyebrow center reveal">Kind Words</p>
+        <h2 class="center reveal">From people who did <em>the work.</em></h2>
+        <div class="slider reveal" id="slider">
+          <!-- [EDIT ME] Replace with real client testimonials (with permission) -->
+          <div class="slide active">
+            <blockquote>
+              <p>
+                &ldquo;I came in thinking I had a motivation problem. Laura helped me see
+                it was a nervous system problem. Six months later I feel like a
+                different person — calmer, clearer, and actually following through.&rdquo;
+              </p>
+              <cite>— Client, marketing executive</cite>
+            </blockquote>
+          </div>
+          <div class="slide">
+            <blockquote>
+              <p>
+                &ldquo;The mix of real psychology and practical body-based tools is what
+                sets her apart. This wasn't vague pep talk — every session gave me
+                something concrete I could use that same day.&rdquo;
+              </p>
+              <cite>— Client, small business owner</cite>
+            </blockquote>
+          </div>
+          <div class="slide">
+            <blockquote>
+              <p>
+                &ldquo;I finally understand what my stress was trying to tell me. Working
+                with Laura gave me back my sleep, my focus, and honestly, my
+                confidence.&rdquo;
+              </p>
+              <cite>— Client, new parent</cite>
+            </blockquote>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-btn" id="prevSlide" aria-label="Previous testimonial">&larr;</button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn" id="nextSlide" aria-label="Next testimonial">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="section-inner narrow">
+        <p class="eyebrow center reveal">FAQ</p>
+        <h2 class="center reveal">Good questions, <em>answered.</em></h2>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>Is coaching the same as therapy?</summary>
+            <p>
+              No — and this distinction matters. While I hold a Master's degree in
+              Psychology, coaching is not psychotherapy, and I do not diagnose or
+              treat mental health conditions. Therapy often focuses on healing the
+              past; coaching is forward-focused, helping generally well-functioning
+              people close the gap between where they are and where they want to be.
+              If our work reveals something better served by a licensed therapist,
+              I'll say so and help you find the right support.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>What does "mind-body" actually mean in practice?</summary>
+            <p>
+              It means we don't treat your mind like it floats in a jar. Stress,
+              focus, motivation, and mood are physiological events as much as mental
+              ones. In sessions, we pair psychological tools (reframing, values work,
+              behavioral design) with body-based tools (breath, movement, grounding,
+              sleep and energy audits) so change is supported from both directions.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>Who do you typically work with?</summary>
+            <p>
+              People navigating high stress, burnout, career transitions, or a
+              nagging sense of being stuck — who want an approach grounded in real
+              psychology rather than generic positivity. <!-- [EDIT ME] adjust ideal client -->
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>How do sessions work?</summary>
+            <p>
+              Sessions are held online via video call. We start with a free
+              20-minute discovery call to make sure we're a good fit. From there,
+              you choose the package that matches your pace, and we set a regular
+              session rhythm with clear goals and practices in between.
+            </p>
+          </details>
+          <details class="reveal">
+            <summary>How long until I see results?</summary>
+            <p>
+              Most clients notice a shift in awareness within the first two or three
+              sessions — and meaningful, visible change in habits and stress levels
+              within two to three months. Deep change takes repetition, which is why
+              ongoing coaching is structured in monthly rhythms.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="section-inner grid-2">
+        <div class="contact-copy">
+          <p class="eyebrow reveal">Get in Touch</p>
+          <h2 class="reveal">Let's start with a <em>conversation.</em></h2>
+          <p class="reveal">
+            Book a free 20-minute discovery call — no pressure, no obligation.
+            We'll talk about where you are, where you want to go, and whether
+            we're the right fit to get there together.
+          </p>
+          <ul class="contact-list reveal">
+            <!-- [EDIT ME] Real email and social handles -->
+            <li><strong>Email</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Instagram</strong> <a href="https://instagram.com/" target="_blank" rel="noopener">@mindfulground</a></li>
+            <li><strong>LinkedIn</strong> <a href="https://linkedin.com/" target="_blank" rel="noopener">Laura Fojanesi</a></li>
+          </ul>
+        </div>
+        <!-- [EDIT ME] This form opens the visitor's email app (mailto).
+             To receive submissions directly, create a free Formspree account and
+             replace the action with your Formspree URL, e.g.
+             action="https://formspree.io/f/yourid" method="POST"
+             Or replace this whole form with an embedded Calendly booking widget. -->
+        <form class="contact-form reveal" action="mailto:hello@example.com" method="get" enctype="text/plain">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            What's on your mind?
+            <textarea name="message" rows="5" placeholder="Tell me a little about what you're navigating right now..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note">Prefer to talk? Mention your availability and I'll send a booking link.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <!-- [EDIT ME] Brand + name -->
+      <p class="footer-logo">Mindful <em>Ground</em></p>
+      <p class="footer-note">
+        Coaching is not a substitute for therapy or medical care. If you are in
+        crisis, please contact a licensed professional or local emergency services.
+      </p>
+      <p class="footer-copy">&copy; 2026 Laura Fojanesi &middot; Mindful Ground Coaching. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

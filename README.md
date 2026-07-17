@@ -1,0 +1,64 @@
+# Mindful Ground — Coaching Website & Social Kit
+
+A one-page website plus an Instagram launch kit for a mind-body life coaching
+practice. Everything is placeholder copy — search the files for **`[EDIT ME]`**
+to find every spot that needs her real details.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `index.html` | The full one-page website (hero, stats, about, approach, quote banner, services, testimonials, FAQ, contact) |
+| `styles.css` | All styling — colors, fonts, layout, animations |
+| `script.js` | Mobile menu, testimonial slider, animated counters, parallax, scroll progress, back-to-top |
+| `images/` | AI-generated placeholder photos (hero, about, banner) — swap for real photos anytime |
+| `social-media-kit.md` | Instagram bios, content pillars, 15 post ideas, 2-week posting plan |
+
+## Preview the site
+
+**Easiest:** double-click `index.html` — it opens in your browser and works fully.
+
+**Or with a local server** (from this folder in PowerShell):
+
+```powershell
+python -m http.server 8080
+```
+
+Then open http://localhost:8080
+
+## What to edit (search for `[EDIT ME]`)
+
+The site uses Laura's real name (**Laura Fojanesi**) with the working brand name
+**"Mindful Ground"** — find-and-replace the brand once she picks a real one.
+
+- **`index.html`** — page title/description, brand name (nav + footer), tagline,
+  bio, credentials, package names/prices, testimonials, FAQ ideal-client line,
+  email address, social links
+- **Photos** — `images/hero.png` and `images/about.png` are AI-generated
+  placeholders (not Laura). Replace them with real photos of her — keep the same
+  filenames and nothing else needs to change. `images/banner.png` (landscape) can
+  stay or be swapped for any wide calm-nature photo.
+- **Stats band** — the four numbers under the hero (years studying, coaching
+  hours, clients) are placeholders; update them in `index.html`
+- **Contact form** — currently uses `mailto:` (opens the visitor's email app).
+  For real form submissions, create a free [Formspree](https://formspree.io)
+  account and replace the form's `action` attribute (comment in the HTML shows
+  exactly where), or embed a [Calendly](https://calendly.com) booking widget instead
+- **`social-media-kit.md`** — handle, bio links, client stories, local hashtags
+
+## Publishing options (when ready)
+
+1. **GitHub Pages** (free) — push this folder to a GitHub repo, enable Pages in
+   settings. Free `*.github.io` URL; custom domains supported.
+2. **Netlify** (free) — drag-and-drop this folder at [app.netlify.com/drop](https://app.netlify.com/drop).
+   Instant live URL; custom domain ~\$12/yr from any registrar.
+3. **Squarespace/Wix** (paid, ~\$16-25/mo) — easier for her to self-edit later;
+   use this site as the design/copy blueprint.
+
+A custom domain like `mindfulground.com` runs \$10-15/year (Namecheap, Cloudflare, Porkbun).
+
+## Design reference
+
+- Colors: sage `#4d5f48`, soft sage `#e9efe6`, cream `#faf7f1`, terracotta `#c98d5f`, ink `#2e352f`
+- Fonts: [Fraunces](https://fonts.google.com/specimen/Fraunces) (headlines) +
+  [Inter](https://fonts.google.com/specimen/Inter) (body) — both free via Google Fonts
