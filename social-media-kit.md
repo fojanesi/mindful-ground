@@ -9,19 +9,23 @@ placeholder — confirm names, handles, and details before posting.
 
 ## 1. Handle & Display Name
 
-**Handle suggestions** (check availability):
+**Existing handles:**
 
-- `@mindfulground` **[EDIT ME]**
-- `@mindfulground.coaching`
-- `@laurafojanesi.coaching` (name-based — best for personal branding)
-- `@themindbodycoach.laura`
+- Laura: [`@letgetlouda`](https://instagram.com/letgetlouda)
+- Antonio: [`@a_cordova`](https://instagram.com/a_cordova)
+
+**Optional shared brand handle** (check availability if they want one account for the practice):
+
+- `@mindfulground`
+- `@mindfulground.health`
 
 **Display name** (searchable — include keywords): `Laura & Antonio | Mind + Body Health`
 
-> Strategy note: run one shared brand account (@mindfulground) fronted by both
-> siblings, and cross-post to Antonio's existing Precision Athlete audience using
-> Instagram collab posts. Laura can also keep a personal professional account that
-> reshares the brand content.
+> Strategy note: two good options. (1) Simplest: post the practice's content from
+> Laura's existing @letgetlouda and use Instagram collab posts with Antonio's
+> @a_cordova so everything appears on both accounts and grows both audiences. (2)
+> Later, if the practice takes off: a dedicated shared brand account fronted by
+> both siblings, with their personal accounts resharing.
 
 > Tip: the display name field is searchable on Instagram, so "Life Coach" and
 > "Mind-Body" in the display name matter more than a clever handle.
@@ -69,7 +73,7 @@ with: Book a call / Website / Newsletter). See section 8.
 4. **Client Journeys & Proof** — anonymized wins, before/after mindset shifts, testimonials (always with permission)
 5. **Meet Your Coach** — her story, why psychology + the body, behind-the-scenes, values, coaching vs. therapy explainers
 6. **Teens & Parents** — what she sees as a school psychologist (anonymized), study-habit science, how parents can support without pushing, teen confidence and motivation
-7. **Total Body Health (collab)** — joint content with brother Antonio Cordova of Precision Athlete (@precisionathlete **[EDIT ME — confirm his handle]**): how strength training changes mood, nutrition and focus, mind-muscle posts, joint reels
+7. **Total Body Health (collab)** — joint content with brother Antonio Cordova of Precision Athlete ([`@a_cordova`](https://instagram.com/a_cordova)): how strength training changes mood, nutrition and focus, mind-muscle posts, joint reels
 
 Suggested mix: 2 science / 2 practice / 1 myth / 1 proof / 1 personal per week-ish rotation,
 with a teens/parents post and an Antonio collab post each slotting in every week or two.
