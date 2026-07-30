@@ -50,9 +50,9 @@ for Laura and Antonio to set together.
   change. `banner.png` (landscape) can stay.
 - **Our Story section** — the family origin story is placeholder copy written
   to sound plausible; the family should replace it with the real version
-- **Family gifts section** — three sibling cards are `[Sibling]` placeholders
-  and the memorial card says "Our Brother"; fill in real names, gifts, and
-  one-liners, and add the late brother's name if the family wants it shown
+- **Family gifts section** — all seven siblings are named (Xochilt, Carmen,
+  Claudio, Antonio, Laura, Andrea, and Gustavo in memoriam); confirm each
+  gift line and role label with the family
 - **Memorial lines** — review the tribute wording in Our Story and the gifts
   grid as a family before sharing widely; it should feel right to everyone
 - **Students & Teens section** — includes a disclaimer that evaluations happen
