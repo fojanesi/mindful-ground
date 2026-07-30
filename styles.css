@@ -315,6 +315,14 @@ img { max-width: 100%; display: block; }
   50% { transform: translateY(-10px); }
 }
 
+.hero-langs {
+  margin-top: 0.7rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--terracotta);
+}
+
 /* soft gradient blobs behind hero */
 .hero-art { position: absolute; inset: 0; pointer-events: none; }
 
@@ -444,6 +452,94 @@ img { max-width: 100%; display: block; }
   background: var(--terracotta);
 }
 
+/* ---------- family gifts ---------- */
+
+.gifts { background: var(--white); }
+
+.gifts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+
+.gift-card {
+  background: var(--cream);
+  border: 1px solid rgba(46, 53, 47, 0.09);
+  border-radius: var(--radius);
+  padding: 1.7rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gift-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.gift-card.active-gift {
+  background: var(--sage-tint);
+  border-color: rgba(77, 95, 72, 0.25);
+}
+
+.gift-card.soon {
+  background: var(--cream);
+  border-style: dashed;
+  border-color: rgba(46, 53, 47, 0.18);
+}
+
+.gift-card.soon h3,
+.gift-card.soon .gift-role,
+.gift-card.soon p { opacity: 0.6; }
+
+.gift-card.memorial {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.gift-card.memorial .gift-role { color: var(--terracotta); }
+
+.gift-card.memorial h3 { color: var(--white); }
+
+.gift-card.memorial p { color: rgba(255, 255, 255, 0.75); }
+
+.gift-card.memorial .gift-status {
+  color: var(--terracotta);
+  border-color: rgba(201, 141, 95, 0.4);
+}
+
+.gift-role {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 0.35rem;
+}
+
+.gift-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.gift-card p {
+  font-size: 0.88rem;
+  flex-grow: 1;
+  margin-bottom: 1.1rem;
+}
+
+.gift-status {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+  border: 1.5px solid rgba(77, 95, 72, 0.3);
+  border-radius: 999px;
+  padding: 0.28rem 0.85rem;
+}
+
 /* ---------- meet the team ---------- */
 
 .team { background: var(--white); }
@@ -526,6 +622,16 @@ img { max-width: 100%; display: block; }
 .story { background: var(--cream); }
 
 .story-copy p { margin-bottom: 1.1rem; }
+
+.memorial-line {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--sage-deep);
+  border-left: 3px solid var(--terracotta);
+  padding-left: 1rem;
+  margin-top: 1.4rem;
+}
 
 /* ---------- cohort sections (adolescents & adults) ---------- */
 
@@ -928,6 +1034,13 @@ img { max-width: 100%; display: block; }
 .contact .grid-2 { align-items: start; }
 
 .contact-copy p { margin-bottom: 1rem; }
+
+.contact-langs {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--terracotta);
+}
 
 .contact-list {
   list-style: none;

@@ -1,10 +1,12 @@
-# Mindful Ground — Team Website & Social Kit
+# Mindful Ground — Family Vision Website & Social Kit
 
-A one-page website plus an Instagram launch kit for a sibling-team mind-body
-health practice: Laura Fojanesi (psychology-based coaching, school psychologist)
-and Antonio Cordova (Precision Athlete — fitness & nutrition), serving both
-adolescents and adults. Search the files for **`[EDIT ME]`** to find every spot
-that needs real details.
+A one-page website plus an Instagram launch kit for a seven-sibling family
+health vision: an international, trilingual (English/Spanish/Italian) family
+bringing each sibling's gift into one whole-health practice. Live offerings
+today: Laura Fojanesi (psychology-based coaching, school psychologist) and
+Antonio Cordova (Precision Athlete — fitness & nutrition), serving adolescents
+and adults. The site honors the older brother the family lost. Search the files
+for **`[EDIT ME]`** to find every spot that needs real details.
 
 ## Files
 
@@ -46,8 +48,13 @@ for Laura and Antonio to set together.
   section — a real sibling photo matters most here), and `students.png` with any
   real student/teen photo — keep the same filenames and nothing else needs to
   change. `banner.png` (landscape) can stay.
-- **Our Story section** — the sibling origin story is placeholder copy written
-  to sound plausible; have Laura and Antonio replace it with the real version
+- **Our Story section** — the family origin story is placeholder copy written
+  to sound plausible; the family should replace it with the real version
+- **Family gifts section** — three sibling cards are `[Sibling]` placeholders
+  and the memorial card says "Our Brother"; fill in real names, gifts, and
+  one-liners, and add the late brother's name if the family wants it shown
+- **Memorial lines** — review the tribute wording in Our Story and the gifts
+  grid as a family before sharing widely; it should feel right to everyone
 - **Students & Teens section** — includes a disclaimer that evaluations happen
   through schools and coaching is not therapy/assessment; have Laura confirm the
   wording fits what she can offer privately in her state
