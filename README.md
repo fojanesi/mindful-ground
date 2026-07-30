@@ -10,7 +10,7 @@ that needs real details.
 
 | File | What it is |
 |---|---|
-| `index.html` | The full one-page website (hero, stats, meet the team, approach, adolescents, quote banner, adults, programs, testimonials, FAQ, contact) |
+| `index.html` | The full one-page website (hero, stats, our story, meet the team, approach, adolescents, quote banner, adults, programs, testimonials, FAQ, contact) |
 | `styles.css` | All styling — colors, fonts, layout, animations |
 | `script.js` | Mobile menu, testimonial slider, animated counters, parallax, scroll progress, back-to-top |
 | `images/` | AI-generated placeholder photos (hero, about, banner) — swap for real photos anytime |
@@ -41,9 +41,13 @@ for Laura and Antonio to set together.
   email address, social links
 - **Photos** — all images in `images/` are AI-generated placeholders (none are
   Laura or Antonio). Replace `hero.png` / `about.png` with real photos of Laura,
-  `fitness.png` with a real photo of Antonio or Precision Athlete, and
-  `students.png` with any real student/teen photo — keep the same filenames and
-  nothing else needs to change. `banner.png` (landscape) can stay.
+  `fitness.png` with a real photo of Antonio or Precision Athlete,
+  `family.png` with a real photo of Laura & Antonio together (the Our Story
+  section — a real sibling photo matters most here), and `students.png` with any
+  real student/teen photo — keep the same filenames and nothing else needs to
+  change. `banner.png` (landscape) can stay.
+- **Our Story section** — the sibling origin story is placeholder copy written
+  to sound plausible; have Laura and Antonio replace it with the real version
 - **Students & Teens section** — includes a disclaimer that evaluations happen
   through schools and coaching is not therapy/assessment; have Laura confirm the
   wording fits what she can offer privately in her state
